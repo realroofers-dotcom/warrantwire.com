@@ -46,6 +46,8 @@
     /* 2026-11-20 (Mark: 'lets get it up on ... warrantwire'): press releases, word for word as sent */
     ["rose",   "/press.html",                 "M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4", "Press releases"],
     ["cal",    "/meetings.html",             "M3 5h18v16H3zM3 10h18M8 3v4M16 3v4", "Meetings: calendar + map"],
+    /* 2026-12-20 (Mark): the list of who is on which SEC form, on both sites */
+    ["violet", "/forms",                     "M6 3h8l4 4v14H6zM14 3v4h4M12 10.2a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8zM8.8 18.2c.5-1.7 1.7-2.5 3.2-2.5s2.7.8 3.2 2.5", "SEC Forms Defined"],
     ["sec",    "/sec-tip",                   "M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6zM9 12l2 2 4-4", "Tip the SEC"],
   ];
   var COLOR = { lime:"#a6f542", rose:"#f28cb1", amber:"#e5b83a", orange:"#f0904a", violet:"#b48be6", green:"#63c48f", teal:"#4fd1c5", sky:"#7cc7f5", blue:"#6fa8e0", coral:"#f08a7e", slate:"#a9b7c8", crash:"#e8796f", gold:"#d9c25a", sec:"#8fb3ee", cal:"#f2c14e" };

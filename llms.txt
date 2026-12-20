@@ -1,0 +1,37 @@
+# Warrant Wire
+
+> Warrant Wire (warrantwire.com) reads what U.S. public companies file with the SEC and reports on warrant financing: who sold warrants, on what terms, and what happened to shareholders. Run by Mark Nejmeh. Opinions, never advice.
+
+Type a ticker to see how many red flags a company's filings carry, free. The full report on one company costs $12. Other SEC filings (8-K, 10-Q, 10-K, proxies and the rest) are read on the sister site, https://8k10q.com
+
+## Main pages
+- [Check a stock](https://warrantwire.com/): the ticker box and the running count of investor losses
+- [SEC Forms Defined](https://warrantwire.com/forms): what each SEC form is and who appears on it, with a question box
+- [How the losses are counted](https://warrantwire.com/counter.html)
+- [Questions answered](https://warrantwire.com/faq.html)
+- [Going concern: about to fold?](https://warrantwire.com/concern.html)
+- [Case studies](https://warrantwire.com/cases.html)
+- [A century of warrants](https://warrantwire.com/warrant-history.html)
+- [State laws that pay fraud victims](https://warrantwire.com/laws.html)
+- [Stockholder meetings](https://warrantwire.com/meetings.html)
+- [File a tip with the SEC](https://warrantwire.com/sec-tip)
+- [Prices](https://warrantwire.com/prices.html)
+- [Press releases](https://warrantwire.com/press.html)
+
+## SEC forms defined
+<!-- forms START -->
+- **Form 3**: The first report of what they own, when they become an insider. Who is on it: New officers, directors and owners of more than 10%.
+- **Form 4**: Each time they buy, sell or are given shares or options. Who is on it: Officers, directors and owners of more than 10%.
+- **Form 5**: The year-end report of what was not reported earlier. Who is on it: Officers, directors and owners of more than 10%.
+- **Form 144**: A notice that they intend to sell restricted or insider stock. Who is on it: Insiders who plan to sell.
+- **8-K**: News: who was hired, who left, reverse splits, bankruptcies, big deals. Who is on it: Officers and directors who come and go, and the auditor when it changes.
+- **10-K**: The yearly report, with the people who stand behind the numbers. Who is on it: The CEO, the finance chief and the directors who sign it, and the auditor.
+- **10-Q**: The quarterly report. The numbers are not audited. Who is on it: The CEO and the finance chief who certify it.
+- **DEF 14A**: Their background, their pay, what they own, and deals with people related to them. Who is on it: Directors, the people running for the board, and top executives.
+- **Schedule 13D**: Who they are and what they plan to do. Who is on it: Anyone who owns more than 5% and may want a say.
+- **Schedule 13G**: How much they own. Who is on it: Anyone who owns more than 5% and says they are only holding.
+- **13F**: The stocks they held at the end of the quarter. Who is on it: Large money managers.
+- **S-1 and S-3**: A plan to sell stock, or to let others resell theirs. Who is on it: The officers and directors who sign it, the company’s lawyers and the auditor.
+- **424B**: The final terms: price, shares, warrants and fees. Who is on it: The bankers selling the deal, the lawyers on it, and any holders selling their shares.
+- **Form D**: Money raised privately. Who is on it: Executives, directors, promoters and anyone paid to find investors.
+<!-- forms END -->
